@@ -1,6 +1,6 @@
 # Digital Mosaic Wall
 
-Next.js + Postgres (Neon on Vercel) event activation. Guests scan a QR code, upload a photo at `/upload`, and it flies into its tile on the big-screen mosaic at `/wall`. Organisers manage events and moderate photos at `/admin`.
+Guests build a shared photo wall at an event. The app uses Next.js and Postgres (Neon on Vercel). Guests scan a QR code, upload a photo at `/upload`, and it flies into its tile on the big-screen mosaic at `/wall`. Organisers manage events and moderate photos at `/admin`.
 
 ## Setup
 The app uses one Postgres database (Neon, free tier) connected through Vercel. It creates its own tables on first run and stores the photos in the database, so there is no SQL to run and no storage buckets to configure.
